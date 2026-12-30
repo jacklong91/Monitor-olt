@@ -2,9 +2,11 @@
     "_caida_OLT2-Z2-ATAMO": 1789655331.4472013,
     "OLT3-N4BDR-ZONA3": "Online",
     "OLT4-Z2-VENETUR": "Online",
-    "OLT6-ZONA1": "Online",
+    "OLT6-ZONA1": "Offline",
+    "_caida_OLT6-ZONA1": 1798652299.3899803,
     "OLT1-N5BDPZ-ZONA3": "Online",
-    "OLT2-N5BDPZ-ZONA3": "Online",
+    "OLT2-N5BDPZ-ZONA3": "Offline",
+    "_caida_OLT2-N5BDPZ-ZONA3": 1798652299.3899803,
     "OLT1-R3-ZONA1": "Online",
     "OLT1-R1-CGNAT1-CRPN": "Offline",
     "OLT2-R1-CGNAT1-CRPN": "Offline",
@@ -14,7 +16,8 @@
     "OLT5-N4BDR-ZONA3": "Online",
     "OLT2-R2-ZONA1-MGTA": "Online",
     "OLT1-N9-R1-ZONA3-MGTA": "Online",
-    "OLT4-N4BDR-ZONA3": "Online",
+    "OLT4-N4BDR-ZONA3": "Offline",
+    "_caida_OLT4-N4BDR-ZONA3": 1798652299.3899803,
     "ultima_alerta_rutina": 1796719252.7361736,
     "bot_reparado_confirmado": true
 }
